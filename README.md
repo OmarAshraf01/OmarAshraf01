@@ -28,4 +28,4 @@ AWS: SageMaker, Step Functions, Lambda, S3. Docker, Git, Linux.
 
 ## Elsewhere
 
-[omarkhafagy.eu.cc](https://omarkhafagy.eu.cc) · [LinkedIn](https://www.linkedin.com/in/omarkhafagy404) · omarkhafagy404@gmail.com
+[omarkhafagy.eu.cc](https://omarkhafagy.eu.cc) · [LinkedIn](https://www.linkedin.com/in/omarkhafagy404) · 
